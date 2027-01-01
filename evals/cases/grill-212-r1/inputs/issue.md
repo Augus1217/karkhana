@@ -1,6 +1,6 @@
 # [E9.2] Let the approver send fixable must-fix items back to the builder
 
-https://github.com/cbeeswax/software-factory/issues/212
+https://github.com/cbeeswax/karkhana/issues/212
 
 From the factory-wide retro of 2026-12-08 (factory/retro-proposals.md, proposal 2).
 
